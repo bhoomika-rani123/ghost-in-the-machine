@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ghost in the Machine — Infiltration</title>
+<link rel="stylesheet" href="./css.style.css" />
+</head>
+<body class="game-body">
+  <div class="game-hud">
+    <div class="hud-left">
+      <div class="hud-item">
+        <span class="label">ENERGY</span>
+        <div class="bar"><div id="energyBar" class="bar-fill"></div></div>
+      </div>
+      <div class="hud-item">
+        <span class="label">CHAOS</span>
+        <span id="chaosVal" class="val">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">TIME</span>
+        <span id="timeVal" class="val">0:00</span>
+      </div>
+    </div>
+
+    <div class="hud-center">
+      <div id="statusText" class="status">GHOST MODE · Click a device to possess</div>
+    </div>
+
+    <div class="hud-right">
+      <button id="pauseBtn" class="btn-ghost">❚❚ Pause</button>
+      <button id="menuBtn" class="btn-ghost">✕ Quit</button>
+    </div>
+  </div>
+
+  <canvas id="game" width="960" height="600"></canvas>
+
+  <div class="game-footer">
+    <div class="legend">
+      <span><i class="dot d-cam"></i>Camera</span>
+      <span><i class="dot d-cof"></i>Coffee</span>
+      <span><i class="dot d-vac"></i>Vacuum</span>
+      <span><i class="dot d-fri"></i>Fridge</span>
+      <span><i class="dot d-pa"></i>PA</span>
+      <span><i class="dot d-door"></i>Door</span>
+      <span><i class="dot d-exit"></i>Exit</span>
+    </div>
+    <div class="controls">
+      [MOUSE] Move ghost · [CLICK] Possess · [E] Activate · [SPACE] Release · [R] Restart
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 id="overlayTitle">—</h2>
+      <p id="overlayMsg">—</p>
+      <div class="overlay-actions">
+        <button id="overlayPrimary" class="btn-primary">Continue</button>
+        <button id="overlaySecondary" class="btn-ghost">Main Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js.storage.js"></script>
+  <script src="js.game.js"></script>
+</body>
+</html>

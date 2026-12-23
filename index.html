@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ghost in the Machine — Login</title>
+<link rel="stylesheet" href="./css.style.css" />
+</head>
+<body class="login-body">
+  <div class="matrix-bg"></div>
+
+  <div class="login-card">
+    <div class="logo">
+      <span class="ghost">👻</span>
+      <h1>Ghost in the Machine</h1>
+      <p class="tagline">Authenticate to infiltrate the facility</p>
+    </div>
+
+    <form id="loginForm" autocomplete="off">
+      <div class="field">
+        <label for="username">OPERATOR ID</label>
+        <input type="text" id="username" maxlength="20" required />
+      </div>
+      <div class="field">
+        <label for="password">ACCESS CODE</label>
+        <input type="password" id="password" maxlength="32" required />
+      </div>
+
+      <div id="errorMsg" class="error"></div>
+
+      <button type="submit" class="btn-primary">
+        <span class="glitch" data-text="INITIALIZE">INITIALIZE</span>
+      </button>
+
+      <p class="hint">Demo: any username + password <code>ghost</code></p>
+    </form>
+
+    <div class="footer">
+      v1.0 · Build 2026.12.21 · Secure Uplink
+    </div>
+  </div>
+
+  <script src="./js.storage.js"></script>
+  <script src="./js.login.js"></script>
+</body>
+</html>

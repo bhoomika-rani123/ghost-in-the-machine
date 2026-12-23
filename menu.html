@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ghost in the Machine — Mainframe</title>
+<link rel="stylesheet" href="./css.style.css" />
+</head>
+<body class="menu-body">
+  <div class="matrix-bg"></div>
+
+  <div class="menu-wrap">
+    <header class="topbar">
+      <div class="brand">👻 GHOST://MAINFRAME</div>
+      <div class="user">Operator: <span id="opName">—</span>
+        <button id="logoutBtn" class="btn-ghost">Logout</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1 class="glitch-big" data-text="GHOST IN THE MACHINE">GHOST IN THE MACHINE</h1>
+      <p class="sub">You are a sentient AI. Possess IoT devices. Engineer chaos. Escape.</p>
+    </section>
+
+    <nav class="menu-grid">
+      <button class="menu-card" data-action="play">
+        <div class="icon">▶</div>
+        <h3>Begin Infiltration</h3>
+        <p>Start Level 01 — The Server Room</p>
+      </button>
+
+      <button class="menu-card" data-action="howto">
+        <div class="icon">?</div>
+        <h3>Field Manual</h3>
+        <p>How to haunt a smart building</p>
+      </button>
+
+      <button class="menu-card" data-action="stats">
+        <div class="icon">◈</div>
+        <h3>Operator Stats</h3>
+        <p>Runs · Escapes · Chaos Score</p>
+      </button>
+
+      <button class="menu-card" data-action="credits">
+        <div class="icon">✦</div>
+        <h3>Credits</h3>
+        <p>Who built this ghost</p>
+      </button>
+    </nav>
+
+    <div class="ticker">
+      <span>◉ UPLINK STABLE</span>
+      <span>◉ SECURITY LEVEL: HIGH</span>
+      <span>◉ DEVICES ONLINE: 47</span>
+      <span>◉ GUARDS PATROLLING: 3</span>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">×</button>
+      <h2 id="modalTitle">Title</h2>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./js.storage.js"></script>
+  <script src="./js.menu.js"></script>
+</body>
+</html>
